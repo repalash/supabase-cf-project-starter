@@ -1,5 +1,7 @@
 # Project Management supabase + cloudflare template
 
+> **Deprecated (2026-12-08).** Moved: this experiment now lives, with its history, in https://github.com/repalash/cf-experiments. This repository is archived.
+
 Simple starter kit for the backend that can also be used as is to create a project management system similar to figma(without realtime collaboration right now) with supabase and cloudflare workers.
 
 All infrastructure is defined as code in the project. The starter sql is present in `starter.sql`, the worker code is in `cf-worker/src/worker.ts` and a sample for the wrangler.toml is present in `wrangler.sample.toml`.
